@@ -1,0 +1,3 @@
+# Runtime dependencies for the human-pose package.
+opencv-python>=4.5,<5.0
+numpy>=1.21

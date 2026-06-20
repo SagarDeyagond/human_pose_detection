@@ -1,0 +1,5 @@
+# Development / testing dependencies.
+-r requirements.txt
+pytest>=7.0
+flake8>=5.0
+black>=23.0
